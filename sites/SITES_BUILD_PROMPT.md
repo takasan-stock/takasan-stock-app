@@ -313,3 +313,24 @@ sites/SITES_V20_1_AUTOMATION_REGISTRY_FIX_SPEC.md
 ```
 
 Register the owner-approved Site-created task IDs explicitly, revoke the old paused IDs, remove title-based identity resolution, and keep schedules at weekdays 05:30 / 19:00 JST.
+
+
+## Version 21 notification health monitor
+
+Use:
+
+```
+sites/SITES_V21_NOTIFICATION_HEALTH_SPEC.md
+```
+
+for owner-facing read-only notification health diagnostics.
+
+## Version 21.1 receipt reconciliation / claim health fix
+
+After Version 21 exposes expired CLAIMED rows for notifications that were actually delivered, apply:
+
+```
+sites/SITES_V21_1_RECEIPT_RECONCILE_SPEC.md
+```
+
+Separate claim lease expiry from receipt verification. Reconcile previous completed same-role task results before new sweep claims, allow safely fenced late ACK after lease expiry, and treat weekend receipt wait as warning rather than failure.
