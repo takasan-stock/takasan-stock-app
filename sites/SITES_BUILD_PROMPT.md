@@ -334,3 +334,14 @@ sites/SITES_V21_1_RECEIPT_RECONCILE_SPEC.md
 ```
 
 Separate claim lease expiry from receipt verification. Reconcile previous completed same-role task results before new sweep claims, allow safely fenced late ACK after lease expiry, and treat weekend receipt wait as warning rather than failure.
+
+
+## Version 21.2 cloud-probe regression fix
+
+If Version 21.1 causes real scheduled MORNING/PROMOTION tasks to fail cloud_probe with `リンク済みcloud taskが必要です`, apply:
+
+```
+sites/SITES_V21_2_CLOUD_PROBE_REGRESSION_FIX_SPEC.md
+```
+
+Restore the proven Version 20.1 role + explicit automation ID authorization boundary. Roll back only the broken linked-cloud-task caller classification, while preserving Version 21.1 receipt reconciliation, late ACK, fencing, and health semantics. Never auto-pause schedules on runtime failure.
