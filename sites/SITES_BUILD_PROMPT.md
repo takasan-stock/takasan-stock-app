@@ -345,3 +345,14 @@ sites/SITES_V21_2_CLOUD_PROBE_REGRESSION_FIX_SPEC.md
 ```
 
 Restore the proven Version 20.1 role + explicit automation ID authorization boundary. Roll back only the broken linked-cloud-task caller classification, while preserving Version 21.1 receipt reconciliation, late ACK, fencing, and health semantics. Never auto-pause schedules on runtime failure.
+
+
+## Version 21.3 unverifiable historical receipt closeout
+
+If a verified role is permanently blocked because an old receipt can no longer be matched to Automation history, apply:
+
+```
+sites/SITES_V21_3_UNVERIFIABLE_RECEIPT_CLOSE_SPEC.md
+```
+
+Do not fabricate DELIVERED. Add a terminal non-delivered CLOSED_UNVERIFIABLE state after bounded real-cloud reconciliation attempts, preserve audit history, do not resend the historical payload, and allow future sweeps to continue.
