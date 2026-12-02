@@ -356,3 +356,14 @@ sites/SITES_V21_3_UNVERIFIABLE_RECEIPT_CLOSE_SPEC.md
 ```
 
 Do not fabricate DELIVERED. Add a terminal non-delivered CLOSED_UNVERIFIABLE state after bounded real-cloud reconciliation attempts, preserve audit history, do not resend the historical payload, and allow future sweeps to continue.
+
+
+## EARLY HUNTER open regression fix
+
+If EARLY HUNTER fails to open while the rest of the Site is usable, apply:
+
+```
+sites/SITES_EARLY_HUNTER_OPEN_FIX_SPEC.md
+```
+
+Pass the existing health/status state into the EARLY page component and prevent a page-only ReferenceError. Do not change EARLY screening logic or normal Snapshot/Render policy.
