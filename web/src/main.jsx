@@ -161,7 +161,7 @@ function App() {
 
       {loading ? <div className="loading">データを読み込み中...</div> : <>
         {page==="home" && <HomePage early={earlyTop} watchBoard={watchBoard} summary={summary} health={health} addWatch={addWatch} openWatch={()=>setPage("watch")} openChart={openChart}/>} 
-        {page==="early" && <EarlyPage rows={earlyTop} watchBoard={watchBoard} addWatch={addWatch}/>}
+        {page==="early" && <EarlyPage rows={earlyTop} watchBoard={watchBoard} addWatch={addWatch} health={health}/>}
         {page==="watch" && <WatchPage rows={watchBoard} saveMemo={saveMemo} removeWatch={removeWatch}/>}
         {page==="ranking" && <RankingPage rows={summary} watchBoard={watchBoard} addWatch={addWatch}/>}
         {page==="chart" && <ChartPage summary={summary} earlyRows={early} stockContext={stockContext} ticker={selectedTicker} setTicker={setSelectedTicker} rows={chart} chartInfo={chartInfo} chartLoading={chartLoading} watchBoard={watchBoard} addWatch={addWatch}/>} 
@@ -283,7 +283,7 @@ function HomePage({early,watchBoard,summary,health,addWatch,openWatch,openChart}
   </>
 }
 
-function EarlyPage({rows,watchBoard,addWatch}){
+function EarlyPage({rows,watchBoard,addWatch,health}){
   const idealCount=rows.filter(ideal).length;
   const watchedCount=rows.filter(r=>isWatched(r,watchBoard)).length;
   const sCount=rows.filter(r=>String(r["初動ランク"]||"")==="S").length;
