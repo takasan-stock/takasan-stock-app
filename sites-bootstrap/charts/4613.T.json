@@ -2,14 +2,6 @@
   "ticker": "4613.T",
   "rows": [
     {
-      "Date": "2025-11-10",
-      "Open": 2380.0,
-      "High": 2384.5,
-      "Low": 2340.5,
-      "Close": 2344.0,
-      "Volume": 1246600.0
-    },
-    {
       "Date": "2025-11-11",
       "Open": 2344.0,
       "High": 2372.0,
@@ -2080,11 +2072,19 @@
       "Low": 2963.0,
       "Close": 3009.0,
       "Volume": 639000.0
+    },
+    {
+      "Date": "2026-12-07",
+      "Open": 3002.0,
+      "High": 3022.0,
+      "Low": 2976.0,
+      "Close": 3000.0,
+      "Volume": 729700.0
     }
   ],
   "source": "J-Quants",
   "primary_source": "J-Quants",
   "fallback_used": false,
   "fallback_reason": null,
-  "generated_at": "2026-12-05T06:38:33+09:00"
+  "generated_at": "2026-12-08T07:23:08+09:00"
 }
