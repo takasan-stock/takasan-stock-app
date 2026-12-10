@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T09:18:53+09:00",
+  "generated_at": "2026-12-10T09:02:40+09:00",
   "source": "Google Sheets via GitHub Actions",
-  "summary_count": 222,
-  "early_count": 8,
-  "watch_context_count": 488,
+  "summary_count": 234,
+  "early_count": 10,
+  "watch_context_count": 485,
   "watchlist_included": false,
   "chart_included": true,
-  "chart_count": 226
+  "chart_count": 239
 }
