@@ -2,14 +2,6 @@
   "ticker": "7013.T",
   "rows": [
     {
-      "Date": "2025-11-17",
-      "Open": 2905.0,
-      "High": 3004.0,
-      "Low": 2870.0,
-      "Close": 2975.5,
-      "Volume": 19591600.0
-    },
-    {
       "Date": "2025-11-18",
       "Open": 2933.0,
       "High": 2941.0,
@@ -2080,11 +2072,19 @@
       "Low": 2585.5,
       "Close": 2667.5,
       "Volume": 11635000.0
+    },
+    {
+      "Date": "2026-12-14",
+      "Open": 2758.0,
+      "High": 2805.0,
+      "Low": 2580.0,
+      "Close": 2600.0,
+      "Volume": 15253100.0
     }
   ],
   "source": "J-Quants",
   "primary_source": "J-Quants",
   "fallback_used": false,
   "fallback_reason": null,
-  "generated_at": "2026-12-12T15:45:32+09:00"
+  "generated_at": "2026-12-15T14:55:06+09:00"
 }
