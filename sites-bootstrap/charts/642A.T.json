@@ -416,11 +416,19 @@
       "Low": 1991.0,
       "Close": 2037.0,
       "Volume": 1183600.0
+    },
+    {
+      "Date": "2026-12-17",
+      "Open": 2050.0,
+      "High": 2068.5,
+      "Low": 2035.0,
+      "Close": 2056.5,
+      "Volume": 1221300.0
     }
   ],
   "source": "J-Quants",
   "primary_source": "J-Quants",
   "fallback_used": false,
   "fallback_reason": null,
-  "generated_at": "2026-12-17T06:55:39+09:00"
+  "generated_at": "2026-12-18T01:08:08+09:00"
 }
